@@ -1,0 +1,94 @@
+Skip to content
+Navigation Menu
+Falak-jvra
+lab-_3
+
+Type / to search
+Code
+Issues
+Pull requests
+Actions
+Projects
+Wiki
+Security
+Insights
+Settings
+Commit b60e2b3
+Falak-jvra
+Falak-jvra
+authored
+on Oct 10, 2025
+Verified
+Add files via upload
+main
+1 parent 
+cff40e8
+ commit 
+b60e2b3
+1 file changed
++50
+-0
+lines changed
+Search within code
+ 
+‎Class_work.txt‎
++50
+Lines changed: 50 additions & 0 deletions
+Original file line number	Diff line number	Diff line change
+@@ -0,0 +1,50 @@
+// Online C++ compiler to run C++ program online
+#include <iostream>
+#include<string>
+#include<iomanip>
+using namespace std;
+int main() 
+{
+    string product1,product2;
+    float total1,total2;
+    int qty1,qty2;
+    //int item Name,Prices,Quantity;
+    int price1,price2;
+    cout<<"Enter product name1\t:";
+    getline(cin,product1);
+    cout<<"Enter"<<" "<<product1<<" "<<"Quantitiy:";
+    cin>>qty1;
+    cout<<"Enter"<<" "<<product1<<" "<<"Price:";
+    cin>>price1;
+    cout<<"Enter product name2\t:";
+    cin>>product2;
+    cout<<"Enter"<<" "<<product2<<" "<<"Quantitiy:";
+    cin>>qty2;
+    cout<<"Enter"<<" "<<product2<<" "<<"Price:";
+    cin>>price2;
+    total1=qty1*price1;
+    total2=qty2*price2;
+    cout<<"Total:"<<" "<<total1<<endl;
+    cout<<"Total:"<<" "<<total2<<endl<<endl;
+    cout<<"Total:"<<" "<<total2<<endl;
+    cout<<setw(20)<<left<<"Product";
+    cout<<setw(20)<<left<<"price";
+    cout<<setw(20)<<left<<"Quantity";
+    cout<<setw(20)<<left<<"Total";
+    cout<<"\n";
+           cout<<"------------------------------------------------------------------\n";
+    cout<<setw(20)<<left<<product1;
+    cout<<setw(20)<<left<<price1;
+    cout<<setw(20)<<left<<qty1;
+    cout<<setw(20)<<left<<total1;
+    cout<<"\n";
+            cout<<"------------------------------------------------------------------\n";
+    cout<<setw(20)<<left<<product2;
+    cout<<setw(20)<<left<<price2;
+    cout<<setw(20)<<left<<qty2;
+    cout<<setw(20)<<left<<total2;
+return 0;
+    
+}
+0 commit comments
+Comments
+0
+ (0)
+Comment
+You're not receiving notifications from this thread.
+
+Copied!
